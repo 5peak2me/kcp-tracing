@@ -12,7 +12,7 @@ constraintlayout = "2.2.2"
 kotlinBinaryCompatibility = "0.18.2"
 jdkVersion = "21"
 compose = "1.12.1"
-compose-material3 = "1.4.0"
+compose-material3 = "1.5.0"
 androidx-activityCompose = "1.13.0"
 pluginPublish = "2.2.1"
 
